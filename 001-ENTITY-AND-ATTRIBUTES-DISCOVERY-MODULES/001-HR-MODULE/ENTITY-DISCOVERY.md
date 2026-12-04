@@ -2356,3 +2356,5 @@ Important Note:
 The exact attributes, relationships, and representation of identification document history will be addressed during the appropriate discovery phases. No additional entities or attributes are being finalized at this stage.
 
 ----
+
+![001-HR-MODULE-ENTITY-DISCOVERY](/001-ENTITY-AND-ATTRIBUTES-DISCOVERY-MODULES/001-HR-MODULE/HR-MODULE-IMAGES/001-HR-MODULE-ENTITY-DISCOVERY.svg)
