@@ -172,3 +172,5 @@
 | `SystemPermissionUpdateDate`   | Records when the permission was last updated.                    | Simple, Single-valued, Stored | The current requirements do not specify a permission update date.                                                                   |
 
 ---
+
+![002-HR-MODULE-ATTRIBUTE-DISCOVERY](/001-ENTITY-AND-ATTRIBUTES-DISCOVERY-MODULES/001-HR-MODULE/HR-MODULE-IMAGES/002-HR-MODULE-ATTRIBUTE-DISCOVERY.svg)
